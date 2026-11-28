@@ -10,7 +10,6 @@ Baixe e extraia o ZIP inteiro. Abra a pasta extraída e execute `Narrative.exe`.
 
 | Obra | O que você vai encontrar |
 | --- | --- |
-| [O Último Clique — versão 2](https://github.com/cwbdado/narrative/releases/download/v1.0/o-ultimo-clique-v2.zip) | Uma história ilustrada em português sobre sair da sua conta ao usar um computador compartilhado. Também serve de exemplo para criar sua primeira obra. |
 | [A Viagem de Pingo — versão 1](https://github.com/cwbdado/narrative/releases/download/v1.0/a-viagem-de-pingo-v1.zip) | Uma aventura ilustrada sobre o ciclo da água, com a história e a ficha do catálogo disponíveis em português, inglês e espanhol. |
 
 No Narrative, abra **Opções → Gerenciar catálogo → Importar obra**. Selecione o ZIP da história inteiro, clique em **Instalar obra** e aguarde a página da obra abrir. Depois, clique em **Ler**.
